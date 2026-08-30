@@ -3,10 +3,6 @@ app.py
 
 HeatImpact AI - Streamlit demo.
 
-Deploy via Streamlit Community Cloud (share.streamlit.io), connected to
-this GitHub repo. Requires requirements.txt in the repo root.
-
-Run locally with: streamlit run app.py
 """
 
 import numpy as np
