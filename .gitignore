@@ -1,0 +1,13 @@
+# Never commit credentials
+.env
+.env.*
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
