@@ -1,7 +1,4 @@
-
-
 " HeatImpact AI - core analysis engine."
-
 
 import sys
 import numpy as np
