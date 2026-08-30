@@ -34,7 +34,7 @@ This is more actionable for a real client (a rideshare company, a city transit p
 
 **Analysis + web demo (no API key needed — uses the included dataset):**
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/heatimpact-ai.git
+git clone https://github.com/WakeelDev/heatimpact-ai.git
 cd heatimpact-ai
 pip install -r requirements.txt
 streamlit run app.py
