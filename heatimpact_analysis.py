@@ -1,23 +1,7 @@
-"""
-heatimpact_analysis.py
 
-HeatImpact AI - core analysis engine.
 
-Takes a CSV of {zone, day, pickup_count (or any operational outcome),
-temp_mean_c} and:
-  1. Controls for zone and day-of-week (so we're not confusing "hot
-     Fridays" with "just Fridays")
-  2. Scans for the temperature threshold where the relationship between
-     heat and demand changes
-  3. Reports the slope below vs above that threshold, with significance
-  4. Prints a plain-language summary a non-technical stakeholder can use
+" HeatImpact AI - core analysis engine."
 
-Usage:
-    python heatimpact_analysis.py data/final_6zone_dataset.csv
-
-Expects columns: zone, day, pickup_count, temp_mean_c
-(day-of-week is derived automatically from the day column)
-"""
 
 import sys
 import numpy as np
